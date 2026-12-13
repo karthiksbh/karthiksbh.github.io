@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -796,7 +796,7 @@
   };
   let saved = null;
   try { saved = localStorage.getItem("paper-theme"); } catch (e) {}
-  setTheme(saved || "light");
+  setTheme(saved || "dark");
   themeBtn.addEventListener("click", () => setTheme(root.dataset.theme === "light" ? "dark" : "light"));
 
   /* Mobile menu */
