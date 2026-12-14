@@ -643,20 +643,20 @@
           </div>
         </article>
         <article class="project reveal" data-d="1">
-          <div class="kicker"><span>RAG · Multi-tenant SaaS</span></div>
+          <div class="kicker"><span>RAG · Document Q&amp;A</span></div>
           <h3>DocMind <em>— document intelligence</em></h3>
-          <p>Semantic search over private documents. Teams upload into their own workspace; answers are grounded in retrieved chunks, and every query stays scoped to its tenant.</p>
+          <p>Ask questions across your own PDFs and notes in one chat. Answers are grounded only in what you uploaded, cite their sources, and say "I couldn't find that" instead of guessing.</p>
           <div class="flow" aria-hidden="true">
-            <span>upload</span><i></i><span>chunk</span><i></i><span>embed</span><i></i><span>ChromaDB</span><i></i><span>retrieve</span><i></i><span>LLM</span>
+            <span>upload</span><i></i><span>chunk</span><i></i><span>embed</span><i></i><span>ChromaDB</span><i></i><span>retrieve</span><i></i><span>Gemini</span>
           </div>
           <ul>
-            <li>Async ingestion & embedding on Celery + Redis, with AWS S3 for document storage — big collections never block the API</li>
-            <li>Metadata-aware retrieval with tuned chunk size, overlap & semantic boundaries</li>
-            <li>Strict per-tenant isolation across documents, embeddings and queries</li>
-            <li>Google OAuth with per-tenant workspace provisioning</li>
+            <li>Async ingestion on Celery workers — uploads never block the API, and several documents process at once</li>
+            <li>Redis response cache: repeat questions return instantly, invalidated when documents change</li>
+            <li>Google OAuth + JWT, with embeddings scoped per user so nobody sees another's documents</li>
+            <li>40+ pytest tests across the RAG pipeline, auth and API</li>
           </ul>
           <div class="foot">
-            <div class="tags" style="margin-top:0"><span class="tag">FastAPI</span><span class="tag">React</span><span class="tag">ChromaDB</span><span class="tag">Celery</span><span class="tag">Redis</span><span class="tag">AWS S3</span></div>
+            <div class="tags" style="margin-top:0"><span class="tag">FastAPI</span><span class="tag">React</span><span class="tag">ChromaDB</span><span class="tag">Gemini</span><span class="tag">Celery</span><span class="tag">Redis</span></div>
             <a class="link" href="https://github.com/karthiksbh/rag-analyzer" target="_blank" rel="noopener">View on GitHub
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
             </a>
