@@ -503,13 +503,13 @@
             <ul>
               <li>Improved API throughput by <b>~40%</b> by redesigning PostgreSQL indexing, selectively denormalizing to cut join overhead, and eliminating N+1 patterns in the Django ORM.</li>
               <li>Shipped core services of the unified support platform — live chat, ticketing, CRM — serving <b>1M+ API requests daily</b> across multiple production tenants.</li>
-              <li>Turned chat-behaviour changes from a release cycle into a config change with a <b>runtime configuration system</b> for timeouts, retries and agent circulation.</li>
               <li>Automated complaint intake and <b>SLA enforcement for banking clients</b>: Microsoft 365 email-to-ticket ingestion (OAuth 2.0, Graph webhooks with auto-renewal, email threading) and a multi-level escalation engine on Celery and RabbitMQ quorum queues, alerting by email, SMS and in-app. This unblocked <b>2 major tenant integrations</b>.</li>
-              <li>Launched <b>paid plans and media delivery for StudioLot</b>: Razorpay subscription billing and team plans, media served from Cloudflare R2 through a Worker, and multiple AI image and video generation models integrated (Django, React/Electron).</li>
+              <li>Launched <b>paid plans for StudioLot</b> with Razorpay subscription billing and team plans, and integrated <b>multiple AI image and video generation models</b> into the product (Django, React/Electron).</li>
+              <li>Built StudioLot's <b>tool-calling AI agent</b> (creates assets, edits storyboards, tunes generation settings within guardrails) and exposed it as a <b>remote MCP server</b> for Claude, Claude Code and Cursor, with <b>OAuth 2.1 claude.ai connectors</b> (PKCE, dynamic client registration) and per-project access checks.</li>
               <li>Cut production incidents by <b>~30%</b> by driving unit-test coverage from 50% to ~90%, with coverage gates in GitHub Actions CI and regression-test review discipline.</li>
               <li>Standardized production deployments across backend services with <b>Docker and Kubernetes</b>, with structured logging for monitoring and debugging live incidents.</li>
             </ul>
-            <div class="tags"><span class="tag">Python</span><span class="tag">Django / DRF</span><span class="tag">PostgreSQL</span><span class="tag">Redis</span><span class="tag">Celery</span><span class="tag">RabbitMQ</span><span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">Microservices</span><span class="tag">OAuth</span><span class="tag">Razorpay</span><span class="tag">Cloudflare R2</span></div>
+            <div class="tags"><span class="tag">Python</span><span class="tag">Django / DRF</span><span class="tag">PostgreSQL</span><span class="tag">Redis</span><span class="tag">Celery</span><span class="tag">RabbitMQ</span><span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">Microservices</span><span class="tag">OAuth 2.1</span><span class="tag">MCP</span><span class="tag">LLM Agents</span></div>
           </div>
         </article>
 
@@ -573,6 +573,7 @@
               <li>Chaos test with real worker processes: <code>kill -9</code>, SIGTERM and SIGSTOP freezes across 100k-job runs</li>
               <li>The chaos test found a claim query that defeated the index — <b>641 ms → 0.9 ms</b> at 100k queued jobs, now guarded by a query-plan test</li>
               <li>Benchmarked against Celery + Redis: Redis has ~1.5× the raw throughput; PGQueue re-runs a crashed worker's jobs in <b>6–31 s vs 2+ min</b></li>
+              <li>Deployed on <b>Kubernetes</b> with a liveness probe and zero-downtime rolling deploys; the chaos test against live pods — crashes, force-deletes, scale-downs, rollouts — lost <b>0 of 50k jobs</b></li>
             </ul>
             <div class="foot">
               <div class="metrics">
@@ -581,7 +582,7 @@
               </div>
             </div>
             <div class="foot" style="margin-top: 24px;">
-              <div class="tags" style="margin-top:0"><span class="tag">Python</span><span class="tag">Django</span><span class="tag">PostgreSQL</span><span class="tag">psycopg 3</span><span class="tag">Docker</span><span class="tag">pytest</span><span class="tag">GitHub Actions</span></div>
+              <div class="tags" style="margin-top:0"><span class="tag">Python</span><span class="tag">Django</span><span class="tag">PostgreSQL</span><span class="tag">psycopg 3</span><span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">pytest</span><span class="tag">GitHub Actions</span></div>
               <a class="link" href="https://github.com/karthiksbh/pgqueue" target="_blank" rel="noopener">View on GitHub
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
               </a>
