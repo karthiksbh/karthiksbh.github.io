@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Karthik Srinivas Bhallamudi — Backend & Applied-AI Engineer</title>
+<title>Karthik Srinivas Bhallamudi — Software Engineer, Backend & Applied AI</title>
 <meta name="description" content="Backend engineer building systems at scale, job queues that survive kill -9, and agentic AI that ships. Python · Django · PostgreSQL · Redis · Celery · LLM agents · RAG.">
 <meta property="og:title" content="Karthik Srinivas Bhallamudi">
 <meta property="og:description" content="I build the backend systems that quietly hold a product together.">
@@ -254,7 +254,7 @@
     transition: border-color .3s, transform .4s cubic-bezier(.2,.8,.2,1);
   }
   .project:hover { border-color: var(--ink-1); transform: translate(-3px, -3px); box-shadow: var(--shadow); }
-  .project .kicker { font-family: var(--mono); font-size: 12px; color: var(--ink-3); display: flex; justify-content: space-between; }
+  .project .kicker { font-family: var(--mono); font-size: 12px; color: var(--ink-3); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 6px 16px; }
   .project h3 { font-family: var(--serif); font-weight: 350; font-size: clamp(30px, 3vw, 40px); line-height: 1.02; letter-spacing: -.02em; margin: 18px 0 14px; }
   .project h3 em { font-style: italic; color: var(--ink-2); }
   .project > p { color: var(--ink-2); margin: 0 0 22px; }
@@ -265,6 +265,19 @@
   .project .link { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; padding: 10px 16px; border-radius: var(--radius); border: 1px solid var(--ink-1); transition: background .2s; }
   .project .link:hover { background: var(--card-hover); }
   .project .link svg { width: 15px; height: 15px; }
+  .project button.link { background: transparent; color: inherit; font-family: inherit; cursor: pointer; }
+  .project .link small { font-family: var(--mono); font-size: 12px; color: var(--ink-3); }
+  .project .links { display: flex; gap: 8px; flex-wrap: wrap; }
+  .kicker .pub { display: inline-flex; align-items: center; gap: 8px; color: var(--ok); }
+  .kicker .pub .live { width: 7px; height: 7px; border-radius: 50%; background: var(--ok); }
+  .install { font: 500 13px var(--mono); color: var(--ink-1); background: var(--bg-2); border: 1px dashed var(--line-strong); border-radius: var(--radius); padding: 10px 14px; cursor: pointer; transition: border-color .2s; }
+  .install:hover { border-color: var(--ink-1); }
+  .install .dim { color: var(--ink-3); }
+  dialog.demo { padding: 0; border: 1px solid var(--line-strong); border-radius: var(--radius); background: #000; width: min(1100px, calc(100vw - 32px)); max-width: none; overflow: visible; box-shadow: var(--shadow); }
+  dialog.demo::backdrop { background: rgba(0,0,0,.75); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); }
+  dialog.demo video { display: block; width: 100%; height: auto; border-radius: var(--radius); }
+  dialog.demo .close { position: absolute; top: -46px; right: 0; width: 38px; height: 38px; display: grid; place-items: center; border-radius: var(--radius); border: 1px solid rgba(255,255,255,.3); background: transparent; color: #fff; cursor: pointer; font-size: 18px; }
+  dialog.demo .close:hover { background: rgba(255,255,255,.12); }
   .impact { font-family: var(--serif); font-size: 44px; line-height: 1; }
   .impact small { display: block; font-family: var(--sans); font-size: 13px; color: var(--ink-3); margin-top: 6px; }
 
@@ -299,7 +312,7 @@
   .honor p { margin: 3px 0 0; font-size: 14px; color: var(--ink-2); }
   .honor a.u { color: var(--ink-1); border-bottom: 1px solid var(--line-strong); transition: border-color .2s; }
   .honor a.u:hover { border-color: var(--accent); }
-  .project code, .about-text code { font-family: var(--mono); font-size: .88em; padding: 1px 5px; border-radius: 3px; background: var(--card-hover); color: var(--ink-1); }
+  .project code, .about-text code { font-family: var(--mono); font-size: .88em; padding: 1px 5px; border-radius: 3px; background: var(--card-hover); color: var(--ink-1); white-space: nowrap; }
   .report { align-self: center; min-width: 0; }
   .report-body { margin: 0; padding: 16px 18px 18px; font-family: var(--mono); font-size: 12.5px; line-height: 1.6; color: var(--ink-2); white-space: pre; overflow-x: auto; }
   .report-body b { color: var(--ink-1); font-weight: 500; }
@@ -415,7 +428,7 @@
           <a class="btn primary" href="#work">See my work
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>
-          <a class="btn ghost" href="Karthik_Bhallamudi_Backend_Engineer.pdf" download>Download resume <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg></a>
+          <a class="btn ghost" href="Karthik_Resume_Software_Engineer.pdf" download>Download resume <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg></a>
         </div>
         <div class="socials">
           <a href="https://github.com/karthiksbh" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg></a>
@@ -454,7 +467,7 @@
       <div class="about-text">
         <div class="eyebrow reveal">01 — About</div>
         <h2 class="title reveal" data-d="1" style="margin-bottom: 36px;">Plumbing that <em>doesn't leak.</em></h2>
-        <p class="reveal" data-d="2">2+ years shipping the platform behind conversational-AI, customer-support and AI film-production products at Affinsys AI. Lately: systems that are proven under failure — a Postgres job queue that survived 237 <code>kill -9</code>s, and LLM agents with the crash-safety and evals that make them trustworthy.</p>
+        <p class="reveal" data-d="2">2+ years shipping the platform behind conversational-AI, customer-support and AI film-production products at Affinsys AI. Lately: systems that are proven under failure — a Postgres job queue, now on PyPI, that survived 237 <code>kill -9</code>s, and LLM agents with the crash-safety and evals that make them trustworthy.</p>
         <p class="reveal" data-d="3">My work sits where three things meet: backend systems that scale, applied LLM/RAG that actually ships, and infrastructure that stays predictable under real load. Before that, I graduated <span style="color:var(--ink-1)">Rank 4 in Computer Science at VIT Vellore</span> with a 9.43 CGPA.</p>
       </div>
       <div class="beliefs">
@@ -499,17 +512,16 @@
           </div>
           <div>
             <h3>Software Engineer</h3>
-            <p class="summary">Backend engineer on the conversational-AI and customer-support platform (BankBuddy.ai, TelcoBuddy.ai, InsureBuddy.ai) and on StudioLot.ai, an AI film-production platform.</p>
+            <p class="summary">Backend engineer on the multi-tenant support and conversational-AI platform for banking, telecom and insurance (BankBuddy.ai, TelcoBuddy.ai, InsureBuddy.ai), and on StudioLot.ai, an AI film-production platform.</p>
             <ul>
-              <li>Improved API throughput by <b>~40%</b> by redesigning PostgreSQL indexing, selectively denormalizing to cut join overhead, and eliminating N+1 patterns in the Django ORM.</li>
-              <li>Shipped core services of the unified support platform — live chat, ticketing, CRM — serving <b>1M+ API requests daily</b> across multiple production tenants.</li>
-              <li>Automated complaint intake and <b>SLA enforcement for banking clients</b>: Microsoft 365 email-to-ticket ingestion (OAuth 2.0, Graph webhooks with auto-renewal, email threading) and a multi-level escalation engine on Celery and RabbitMQ quorum queues, alerting by email, SMS and in-app. This unblocked <b>2 major tenant integrations</b>.</li>
-              <li>Launched <b>paid plans for StudioLot</b> with Razorpay subscription billing and team plans, and integrated <b>multiple AI image and video generation models</b> into the product (Django, React/Electron).</li>
-              <li>Built StudioLot's <b>tool-calling AI agent</b> (creates assets, edits storyboards, tunes generation settings within guardrails) and exposed it as a <b>remote MCP server</b> for Claude, Claude Code and Cursor, with <b>OAuth 2.1 claude.ai connectors</b> (PKCE, dynamic client registration) and per-project access checks.</li>
-              <li>Cut production incidents by <b>~30%</b> by driving unit-test coverage from 50% to ~90%, with coverage gates in GitHub Actions CI and regression-test review discipline.</li>
-              <li>Standardized production deployments across backend services with <b>Docker and Kubernetes</b>, with structured logging for monitoring and debugging live incidents.</li>
+              <li>Scaled the multi-tenant support platform to <b>1M+ API requests/day</b> and raised throughput <b>~40%</b>, by owning the live chat, ticketing and CRM backends, redesigning PostgreSQL indexes and eliminating N+1 queries.</li>
+              <li>Automated email-to-ticket creation and SLA escalation for <b>5+ banking clients</b>, by building Microsoft 365 ingestion (OAuth 2.0, Graph webhooks) and a multi-level escalation engine on Celery and RabbitMQ.</li>
+              <li>Launched <b>paid plans for StudioLot</b> by building Razorpay subscription and team billing and integrating <b>multiple AI image and video models</b>.</li>
+              <li>Built StudioLot's <b>AI agent with 10+ tools</b> and an <b>MCP server</b>, so ChatGPT, Claude Code and Cursor can connect to it securely through OAuth.</li>
+              <li>Cut production incidents <b>~30%</b>, by raising test coverage to ~90% with CI coverage gates and standardizing Docker deployments.</li>
+              <li>Cut agent-handoff response times <b>~70%</b>, by optimizing the async bot-to-agent handoff between services.</li>
             </ul>
-            <div class="tags"><span class="tag">Python</span><span class="tag">Django / DRF</span><span class="tag">PostgreSQL</span><span class="tag">Redis</span><span class="tag">Celery</span><span class="tag">RabbitMQ</span><span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">Microservices</span><span class="tag">OAuth 2.1</span><span class="tag">MCP</span><span class="tag">LLM Agents</span></div>
+            <div class="tags"><span class="tag">Python</span><span class="tag">Django / DRF</span><span class="tag">PostgreSQL</span><span class="tag">Redis</span><span class="tag">Celery</span><span class="tag">RabbitMQ</span><span class="tag">Docker</span><span class="tag">Microservices</span><span class="tag">OAuth</span><span class="tag">MCP</span><span class="tag">LLM Agents</span></div>
           </div>
         </article>
 
@@ -522,7 +534,6 @@
             <h3>Software Engineer Intern</h3>
             <p class="summary">Worked on BotPlatform, the conversational-AI product deployed for enterprise customers.</p>
             <ul>
-              <li>Reduced agent-handoff response times by <b>70%</b> by optimizing inter-service calls and tightening the bot ↔ live-agent handoff protocol.</li>
               <li>Hardened BotPlatform for production: resolved worker timeouts, closed vulnerabilities, and rebuilt logging so on-call could actually debug live incidents.</li>
               <li>Designed session-lifecycle logic and structured-logging primitives that made sessions measurably more robust for downstream tenants.</li>
               <li>Seeded a testing-first culture by refactoring core Bot components and raising coverage on my modules.</li>
@@ -565,15 +576,16 @@
       <div class="projects">
         <article class="project featured reveal" data-d="1">
           <div>
-            <div class="kicker"><span>Distributed systems · Open source</span></div>
+            <div class="kicker"><span>Distributed systems · Open source</span><span class="pub"><span class="live"></span>Published on PyPI</span></div>
             <h3>PGQueue <em>— Durable Job Queue for Django on Postgres</em></h3>
-            <p>A durable background-job queue and Django Tasks backend that needs only Postgres, not Redis. Jobs are enqueued in the same transaction as your data, so a job is never sent for a row that was rolled back.</p>
+            <p>Background jobs for Django on the Postgres you already have, instead of Celery + Redis. Jobs are enqueued in the same transaction as your data, so a job is never sent for a row that was rolled back. Published on PyPI as <code>django-pgq</code>, for Django 5.2–6.1.</p>
             <ul>
               <li><code>SKIP LOCKED</code> claiming, heartbeat leases and <b>fencing tokens</b> that reject writes from workers that lost their lease</li>
               <li>Chaos test with real worker processes: <code>kill -9</code>, SIGTERM and SIGSTOP freezes across 100k-job runs</li>
               <li>The chaos test found a claim query that defeated the index — <b>641 ms → 0.9 ms</b> at 100k queued jobs, now guarded by a query-plan test</li>
-              <li>Benchmarked against Celery + Redis: Redis has ~1.5× the raw throughput; PGQueue re-runs a crashed worker's jobs in <b>6–31 s vs 2+ min</b></li>
-              <li>Deployed on <b>Kubernetes</b> with a liveness probe and zero-downtime rolling deploys; the chaos test against live pods — crashes, force-deletes, scale-downs, rollouts — lost <b>0 of 50k jobs</b></li>
+              <li>Benchmarked against Celery + Redis: Redis has ~1.5× the raw throughput; PGQueue re-runs a crashed worker's jobs in <b>6–31 s vs 2+ min</b>, and LISTEN/NOTIFY cuts idle pickup from 517 ms to <b>9 ms</b></li>
+              <li>Deployed on <b>Kubernetes</b> with a liveness probe and zero-downtime rolling deploys; the chaos test against live pods — 83 injected failures (crashes, force-deletes, scale-downs, rollouts) — lost <b>0 of 50k jobs</b></li>
+              <li>Async tasks, cron schedules, a live jobs dashboard and a backend for Django's built-in tasks framework; CI covers Python 3.10–3.13 and Postgres 14–17</li>
             </ul>
             <div class="foot">
               <div class="metrics">
@@ -583,9 +595,20 @@
             </div>
             <div class="foot" style="margin-top: 24px;">
               <div class="tags" style="margin-top:0"><span class="tag">Python</span><span class="tag">Django</span><span class="tag">PostgreSQL</span><span class="tag">psycopg 3</span><span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">pytest</span><span class="tag">GitHub Actions</span></div>
-              <a class="link" href="https://github.com/karthiksbh/pgqueue" target="_blank" rel="noopener">View on GitHub
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
-              </a>
+            </div>
+            <div class="foot" style="margin-top: 20px; justify-content: flex-start;">
+              <button class="install copy" data-copy="pip install django-pgq" aria-label="Copy install command"><span class="dim">$</span> pip install django-pgq</button>
+              <div class="links">
+                <button class="link" type="button" data-video="assets/pgqueue-demo.mp4" data-poster="assets/pgqueue-demo-poster.jpg">Watch demo <small>1:15</small>
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg>
+                </button>
+                <a class="link" href="https://pypi.org/project/django-pgq/" target="_blank" rel="noopener">PyPI
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                </a>
+                <a class="link" href="https://github.com/karthiksbh/pgqueue" target="_blank" rel="noopener">GitHub
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                </a>
+              </div>
             </div>
           </div>
           <div class="term report" aria-hidden="true">
@@ -612,12 +635,12 @@
           <div>
             <div class="kicker"><span>Agentic AI · Open source</span></div>
             <h3>DayPilot <em>— an AI assistant that asks first</em></h3>
-            <p>A self-hosted GenAI assistant on Telegram that tracks your commitments, plans your day in Google Calendar and drafts email replies — and only acts after you tap Approve.</p>
+            <p>A self-hosted Claude agent on Telegram that tracks your commitments, plans your day in Google Calendar and drafts Gmail replies — and only acts after you tap Approve.</p>
             <ul>
-              <li>Agent framework of <b>11 typed tools with risk tiers</b>: reads run automatically, calendar edits and emails wait for approval</li>
+              <li><b>11 typed tools with risk tiers</b>: reads run automatically, while calendar edits and emails need approval that's enforced in code, so a prompt injection can't trigger an action</li>
               <li>Calendar and mail behind swappable provider interfaces — Google or a built-in fallback</li>
               <li>Crash-safe execution: every step checkpointed in PostgreSQL, and tool results stored in the same transaction as their side effects</li>
-              <li>50-case LLM eval suite that grades outcomes, including prompt-injection attacks — at ~$0.009 per request and 5.6 s p50</li>
+              <li>50-case LLM eval suite that grades outcomes, including prompt-injection attacks; fixing the tool-schema and prompt failures it exposed took it to <b>50/50</b>, at ~$0.009 and 5.6 s per request</li>
             </ul>
             <div class="foot">
               <div class="metrics">
@@ -627,9 +650,16 @@
             </div>
             <div class="foot" style="margin-top: 24px;">
               <div class="tags" style="margin-top:0"><span class="tag">Python</span><span class="tag">Django</span><span class="tag">Celery</span><span class="tag">PostgreSQL</span><span class="tag">Redis</span><span class="tag">Docker</span><span class="tag">Claude API</span></div>
-              <a class="link" href="https://github.com/karthiksbh/daypilot" target="_blank" rel="noopener">View on GitHub
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
-              </a>
+            </div>
+            <div class="foot" style="margin-top: 20px; justify-content: flex-start;">
+              <div class="links">
+                <button class="link" type="button" data-video="assets/daypilot-demo.mp4" data-poster="assets/daypilot-demo-poster.jpg">Watch demo <small>0:27</small>
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg>
+                </button>
+                <a class="link" href="https://github.com/karthiksbh/daypilot" target="_blank" rel="noopener">GitHub
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                </a>
+              </div>
             </div>
           </div>
           <div class="chat" aria-hidden="true">
@@ -696,19 +726,19 @@
       <div class="skills">
         <div class="skill-group reveal" data-d="1">
           <h4>Backend</h4>
-          <div class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Java</span><span class="tag">Django</span><span class="tag">DRF</span><span class="tag">FastAPI</span><span class="tag">Flask</span><span class="tag">REST APIs</span><span class="tag">Microservices</span><span class="tag">OAuth 2.0</span><span class="tag">DSA</span><span class="tag">OOP</span></div>
+          <div class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Java</span><span class="tag">Django</span><span class="tag">DRF</span><span class="tag">FastAPI</span><span class="tag">Flask</span><span class="tag">REST APIs</span><span class="tag">Microservices</span><span class="tag">System design</span><span class="tag">OAuth 2.0</span><span class="tag">React.js</span><span class="tag">DSA</span><span class="tag">OOP</span></div>
         </div>
         <div class="skill-group reveal" data-d="2">
           <h4>Data & distributed</h4>
-          <div class="tags"><span class="tag">PostgreSQL</span><span class="tag">Redis</span><span class="tag">Database design</span><span class="tag">Celery</span><span class="tag">RabbitMQ</span><span class="tag">Task queues</span><span class="tag">Pub/Sub</span><span class="tag">Concurrency & locking</span><span class="tag">Fault tolerance</span><span class="tag">Idempotency</span><span class="tag">Chaos testing</span><span class="tag">Benchmarking</span><span class="tag">Load testing (Locust)</span></div>
+          <div class="tags"><span class="tag">PostgreSQL</span><span class="tag">Redis</span><span class="tag">Vector databases</span><span class="tag">Database design</span><span class="tag">Query optimization</span><span class="tag">Celery</span><span class="tag">RabbitMQ</span><span class="tag">Task queues</span><span class="tag">Pub/Sub</span><span class="tag">Concurrency & locking</span><span class="tag">Fault tolerance</span><span class="tag">Idempotency</span><span class="tag">Chaos testing</span><span class="tag">Benchmarking</span><span class="tag">Load testing (Locust)</span></div>
         </div>
         <div class="skill-group reveal" data-d="3">
           <h4>GenAI / ML</h4>
-          <div class="tags"><span class="tag">Agentic AI</span><span class="tag">Tool calling</span><span class="tag">RAG</span><span class="tag">LLM evaluation</span><span class="tag">Prompt engineering</span><span class="tag">Claude API</span><span class="tag">LangChain</span><span class="tag">LangGraph</span><span class="tag">Embeddings</span><span class="tag">Vector search</span></div>
+          <div class="tags"><span class="tag">Agentic AI</span><span class="tag">Tool calling</span><span class="tag">MCP</span><span class="tag">RAG</span><span class="tag">LLM evaluation</span><span class="tag">Prompt engineering</span><span class="tag">Claude API</span><span class="tag">OpenAI API</span><span class="tag">LangChain</span><span class="tag">LangGraph</span><span class="tag">Embeddings</span><span class="tag">Vector search</span></div>
         </div>
         <div class="skill-group reveal" data-d="4">
           <h4>Cloud & DevOps</h4>
-          <div class="tags"><span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">CI/CD (GitHub Actions)</span><span class="tag">AWS (S3, EC2)</span><span class="tag">Git</span><span class="tag">Linux</span></div>
+          <div class="tags"><span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">Nginx</span><span class="tag">CI/CD (GitHub Actions)</span><span class="tag">AWS (S3, EC2)</span><span class="tag">Git</span><span class="tag">Linux</span></div>
         </div>
       </div>
     </div>
@@ -760,8 +790,8 @@
         </div>
         <div class="c-card">
           <small>Résumé</small>
-          <a href="Karthik_Bhallamudi_Backend_Engineer.pdf" download>Download PDF</a>
-          <a class="copy" href="Karthik_Bhallamudi_Backend_Engineer.pdf" target="_blank" rel="noopener">View</a>
+          <a href="Karthik_Resume_Software_Engineer.pdf" download>Download PDF</a>
+          <a class="copy" href="Karthik_Resume_Software_Engineer.pdf" target="_blank" rel="noopener">View</a>
         </div>
       </div>
       <div class="contact-links reveal" data-d="4">
@@ -779,6 +809,11 @@
     <span class="clock">Hyderabad · <span id="clock">--:--</span> IST</span>
   </div>
 </footer>
+
+<dialog class="demo" id="demo" aria-label="Project demo video">
+  <button class="close" type="button" aria-label="Close video">✕</button>
+  <video controls playsinline preload="none"></video>
+</dialog>
 
 <script>
 (() => {
@@ -892,10 +927,23 @@
 
   /* Copy contact details */
   document.querySelectorAll("button.copy").forEach(btn => btn.addEventListener("click", async () => {
+    const label = btn.innerHTML;
+    if (btn.dataset.busy) return;
+    btn.dataset.busy = "1";
     try { await navigator.clipboard.writeText(btn.dataset.copy); btn.textContent = "Copied"; }
     catch (e) { btn.textContent = "Press ⌘/Ctrl+C"; }
-    setTimeout(() => { btn.textContent = "Copy"; }, 1600);
+    setTimeout(() => { btn.innerHTML = label; delete btn.dataset.busy; }, 1600);
   }));
+
+  /* Project demo videos */
+  const demo = document.getElementById("demo"), demoVideo = demo.querySelector("video");
+  document.querySelectorAll("[data-video]").forEach(btn => btn.addEventListener("click", () => {
+    if (demoVideo.getAttribute("src") !== btn.dataset.video) { demoVideo.poster = btn.dataset.poster; demoVideo.src = btn.dataset.video; }
+    demo.showModal(); demoVideo.play().catch(() => {});
+  }));
+  demo.querySelector(".close").addEventListener("click", () => demo.close());
+  demo.addEventListener("click", e => { if (e.target === demo) demo.close(); });
+  demo.addEventListener("close", () => demoVideo.pause());
 
   /* Footer */
   document.getElementById("year").textContent = new Date().getFullYear();
